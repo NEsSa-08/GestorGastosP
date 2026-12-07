@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="film.jpeg" type="image/x-icon">
+    <title>Gestor de Gastos</title>
+</head>
+<body>
+    <header>
+        <div class="nav-header">
+            <nav >
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+<div class="history-container">
+ <section class="section-history split">
+    <div>
+        <select class="history-list" id="filter-history">
+        <option value="all">All</option>
+        <option value="income">Income</option>
+        <option value="bills">Bills</option>
+    </select>
+    </div>
+    <div class="section-history-table">
+        <h2>History</h2>
+    <div class="table-history-container">
+        <ul id="table-history-content" class="table">
+        </ul>
+    </div>
+    </div>
+    
+ </section>
+    <section class="section-movements split">
+    <h2>History Of The Movements</h2>
+    <div class="table-movements-container">
+        <ul id="table-movements-content" class="table">
+        </ul>
+    </div>
+ </section>
+
+</div>
+
+<script src="history.js"></script>
+</body>
+</html>

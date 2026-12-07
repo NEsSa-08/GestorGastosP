@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="film.jpeg" type="image/x-icon">
+    <title>Gestor de Gastos</title>
+</head>
+<body>
+    <header>
+        <div class="nav-header">
+            <nav >
+            <ul>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </nav>
+        </div>
+        
+    </header>
+    
+    <section class="dashboard">
+         <section class="section-panel">
+    <div class="card-container">
+        <div class="card-total card">
+            <h2>Total Balance</h2>
+            <p id="total-balance">$0.00</p>
+        </div>
+        <div class="card-income card">
+            <h2>income</h2>
+            <p id="income">$0.00</p>
+        </div>
+        <div class="card-bills card">
+            <h2>bills</h2>
+            <p id="bills">$0.00</p>
+        </div>
+    </div>
+   </section> 
+        
+        
+            <section class="section-form">
+    <div class="form-container ">
+        <input type="text" id="description" placeholder="Description" maxlength="25">
+        <div class="category-container">
+            <div class="category-split">
+                <input type="number" id="amount" class="amount" placeholder="Amount" step="0.01">
+                <span id="aviso" class="aviso">aviso, este campo debe ser llenado</span>
+            </div>
+            
+            <select id="category" class="category active">
+                <option value="income">Income</option>
+                <option value="bills">Bills</option>
+            </select>
+        </div>
+        <button id="add">Add</button>
+    </div>
+
+   </section>
+    </section>
+        
+           
+        
+
+<script src="app.js"></script>
+</body>
+</html>
